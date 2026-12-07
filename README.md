@@ -58,6 +58,21 @@ print(features.shape)  # (5, 256)
 To use the learning and generative layers, install their packages after the
 core package as described in [the install guide](docs/ORGANIZATION.md).
 
+## Scene graphs from images and videos
+
+The image graphicalizer offers the existing geometry-based segment workflow
+and a local Mirage option that reads image pixels directly. Mirage outputs
+object evidence and directed semantic relations. Video samples the same scene
+graph representation at actual frame timestamps, without assuming that object
+IDs match across frames.
+
+After the Quickstart, install the optional backend from a sibling
+[SemanticGraphicalizer](https://github.com/fabriziocosta/SemanticGraphicalizer)
+checkout: `python -m pip install -e '../SemanticGraphicalizer[video]'`
+(or `[mirage]` for images only). See the
+[image and video example](repos/abstractgraph-graphicalizer/README.md#local-image-and-video-scene-graphs)
+for extracting scenes and converting them to AbstractGraph.
+
 ## Repository Roles
 
 ### [abstractgraph-graphicalizer](repos/abstractgraph-graphicalizer/README.md)
